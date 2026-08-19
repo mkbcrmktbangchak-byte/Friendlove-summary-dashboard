@@ -156,7 +156,8 @@
     <p><strong>Wk1–Wk4 (Jun–Jul, 12 days):</strong> “เพื่อนรัก แก้วที่ 2 ราคา 20 บาท” — 2nd cup at a fixed ฿20.</p>
     <p><strong>Wk5 (3–5 Aug, 3 days):</strong> “เพื่อนรัก (แก้วที่ 2_50%)” — 2nd cup at <strong>50% off</strong>. This is the Phase 2 segmentation mechanic described in Master CLAUDE.md, now live. Wk5 also ran in <strong>Week 1 of the month</strong>, not the documented Week 2 &amp; 3 window.</p>
     <p>Combined totals below aggregate both versions and are valid as a <em>cumulative campaign result</em>. They must <strong>not</strong> be read as a single-mechanic performance series. Version-level comparison is in the Week-over-Week dashboard.</p>
-    <p><strong>LINE OA data is now complete for all five rounds.</strong> Wk5 broadcast: Sent 290,442 · Opens 118,104 · Clicks 15,952 · Redeemed 7,853. All funnel KPIs below are on the full 5-week, 15-day base.</p>
+    <p><strong>Wk5 counting basis = redemptions with matched sales (7,850).</strong> 3 of the 7,853 vouchers marked “Used with Transaction” have no POS record at all — no sale date, shop, bill or amount (Transaction Ids 412939, 184165, 30806) — and are excluded from every Wk5 figure so counts, sales and store-format splits reconcile to one base. They carry zero sales and zero discount, so no financial total changes. Raised with IT.</p>
+    <p><strong>LINE OA data is now complete for all five rounds.</strong> Wk5 broadcast: Sent 290,442 · Opens 118,104 · Clicks 15,952 · Redeemed 7,850. All funnel KPIs below are on the full 5-week, 15-day base.</p>
   </div>
 
   <!-- KPI ROW 1 -->
@@ -164,13 +165,13 @@
   <div class="kpi-grid">
     <div class="kpi-card">
       <div class="kpi-label">Total Redemptions</div>
-      <div class="kpi-value">39,903</div>
+      <div class="kpi-value">39,900</div>
       <div class="kpi-unit">vouchers used · 15-day total</div>
-      <span class="kpi-pill pill-good">Wk1 4,553 · Wk2 5,284 · Wk3 11,865 · Wk4 10,348 · Wk5 7,853</span>
+      <span class="kpi-pill pill-good">Wk1 4,553 · Wk2 5,284 · Wk3 11,865 · Wk4 10,348 · Wk5 7,850</span>
     </div>
     <div class="kpi-card accent-black">
       <div class="kpi-label">Unique Customers</div>
-      <div class="kpi-value">17,353<span style="font-size:18px;color:var(--gray-mid)"> + 7,851</span></div>
+      <div class="kpi-value">17,353<span style="font-size:18px;color:var(--gray-mid)"> + 7,848</span></div>
       <div class="kpi-unit">Wk1–4 deduped + Wk5 members</div>
       <span class="kpi-pill pill-warn">Cross-file dedup not possible</span>
     </div>
@@ -236,7 +237,7 @@
           <tr style="background:#f2fbfa"><td><span class="week-badge wb-5">W5</span><strong>4 Aug</strong></td><td style="color:var(--teal-dark)">2,215</td><td style="color:var(--teal-dark)">199,398</td><td style="color:var(--teal-dark)">64,117</td></tr>
           <tr style="background:#f2fbfa"><td><span class="week-badge wb-5">W5</span><strong>5 Aug</strong></td><td style="color:var(--teal-dark)">1,360</td><td style="color:var(--teal-dark)">123,959</td><td style="color:var(--teal-dark)">38,944</td></tr>
         </tbody>
-        <tfoot><tr><td>Total</td><td>39,903</td><td>3,256,618</td><td>1,498,758</td></tr></tfoot>
+        <tfoot><tr><td>Total</td><td>39,900</td><td>3,256,618</td><td>1,498,758</td></tr></tfoot>
       </table>
       <p style="margin-top:10px;font-size:12px;color:var(--gray-soft)">
         Campaign single-day record remains 20 Jul (5,495). Wk5 Day 1 (3 Aug) = 4,275 under the new 50% mechanic — 2nd highest Day-1 result of the campaign.
@@ -254,7 +255,7 @@
         <thead><tr><th>Metric</th><th>Phase 1 — Wk1–Wk4</th><th style="color:var(--teal-dark)">Phase 2 — Wk5</th><th>Gap</th></tr></thead>
         <tbody>
           <tr><td>Campaign days</td><td>12</td><td style="color:var(--teal-dark)">3</td><td>—</td></tr>
-          <tr><td>Redemptions / day</td><td>2,671</td><td style="color:var(--teal-dark);font-weight:800">2,618</td><td style="color:#666">−2.0%</td></tr>
+          <tr><td>Redemptions / day</td><td>2,671</td><td style="color:var(--teal-dark);font-weight:800">2,617</td><td style="color:#666">−2.0%</td></tr>
           <tr><td>Net Sales / day</td><td>฿214,139</td><td style="color:var(--teal-dark);font-weight:800">฿228,984</td><td style="color:#1e6b36;font-weight:700">+6.9%</td></tr>
           <tr><td>Discount / day</td><td>฿104,217</td><td style="color:var(--teal-dark);font-weight:800">฿82,717</td><td style="color:#1e6b36;font-weight:700">−20.6%</td></tr>
           <tr><td>Avg. Ticket</td><td>฿80.2</td><td style="color:var(--teal-dark);font-weight:800">฿87.5</td><td style="color:#1e6b36;font-weight:700">+9.1%</td></tr>
@@ -310,7 +311,7 @@
     <div class="kpi-card">
       <div class="kpi-label">Click → Redeem</div>
       <div class="kpi-value">48.8%</div>
-      <div class="kpi-unit">39,903 of 81,845 clicks</div>
+      <div class="kpi-unit">39,900 of 81,845 clicks</div>
       <span class="kpi-pill pill-good">Excellent ✓</span>
     </div>
     <div class="kpi-card accent-teal">
@@ -338,10 +339,10 @@
         </div>
         <div class="funnel-step">
           <div class="funnel-bar" style="width:54%;background:var(--red-mid)"><span>Clicked Image</span><span>81,845 <span style="font-weight:400;font-size:12px">(5.8%)</span></span></div>
-          <div class="funnel-drop">▼ Did not redeem &nbsp; 51.2% &nbsp; (41,942)</div>
+          <div class="funnel-drop">▼ Did not redeem &nbsp; 51.2% &nbsp; (41,945)</div>
         </div>
         <div class="funnel-step">
-          <div class="funnel-bar funnel-last" style="width:30%;background:var(--red-light);color:var(--black)"><span>Redeemed</span><span style="color:var(--red);font-weight:800">39,903 <span style="font-weight:400;font-size:12px">(2.84%)</span></span></div>
+          <div class="funnel-bar funnel-last" style="width:30%;background:var(--red-light);color:var(--black)"><span>Redeemed</span><span style="color:var(--red);font-weight:800">39,900 <span style="font-weight:400;font-size:12px">(2.84%)</span></span></div>
         </div>
       </div>
       <p style="font-size:12px;color:var(--gray-soft);margin-top:10px">445,667 members opened the message but never clicked — <strong>84.5% of all opens</strong>. This remains the single biggest recoverable pool in the campaign, and it widened in Wk5 (CTOR 13.5%, a campaign low).</p>
@@ -372,9 +373,9 @@
   <div class="grid-2">
     <div class="card">
       <div class="card-title">Redemptions by Hour (All 15 Days)</div>
-      <div class="card-sub">Peak: 08:00 (7,707 redemptions) · 07:00 close behind at 7,471</div>
+      <div class="card-sub">Peak: 08:00 (7,706 redemptions) · 07:00 close behind at 7,470</div>
       <div style="position:relative;height:250px"><canvas id="hourlyChart"></canvas></div>
-      <p style="font-size:12px;color:var(--gray-soft);margin-top:8px">Morning block 06:00–10:00 = 27,890 uses (<strong>69.9%</strong> of all redemptions). Staffing and stock readiness before 07:00 is the single highest-leverage operational control.</p>
+      <p style="font-size:12px;color:var(--gray-soft);margin-top:8px">Morning block 06:00–10:00 = 27,888 uses (<strong>69.9%</strong> of all redemptions). Staffing and stock readiness before 07:00 is the single highest-leverage operational control.</p>
     </div>
     <div class="card">
       <div class="card-title">Overall Sales by Category (ex.vat)</div>
@@ -410,6 +411,9 @@
       <div class="card-title">Products by Redemption — 5-Week Combined</div>
       <div class="card-sub">R- variants merged · Net Sales ex.vat (THB)</div>
       <div style="position:relative;height:320px"><canvas id="productChart"></canvas></div>
+      <p style="font-size:12px;color:#7a5400;background:#fff8e1;border:1px solid #ffe082;border-radius:6px;padding:8px 12px;margin-top:12px">
+        <strong>Data note — product counts do not tie to redemption counts.</strong> Wk1, Wk2, Wk4 and Wk5 product totals reconcile to their redemption totals within 1.5%, but the inherited <strong>Wk3 product figures sum to 19,915 against 11,865 Wk3 redemptions</strong> — they appear to be counted per product line rather than per redemption. The 5-week product totals here therefore overstate unit counts; the <em>ranking</em> and the sales values remain valid. Wk1–Wk4 raw files are needed to restate this chart on a single basis.
+      </p>
     </div>
     <div class="card">
       <div class="card-title">Top 10 Shops by Redemption — Week 5 (3–5 Aug)</div>
@@ -506,13 +510,13 @@
         <div style="background:var(--gray-bg);border-radius:8px;padding:16px;border:1px solid var(--gray-line)">
           <div style="font-size:11px;font-weight:800;color:var(--gray-soft);letter-spacing:0.06em;text-transform:uppercase;margin-bottom:6px">From Sent (LINE OA)</div>
           <div style="font-size:32px;font-weight:800;color:var(--black);line-height:1">2.84%</div>
-          <div style="font-size:12px;color:var(--gray-mid);margin-top:4px">39,903 ÷ 1,403,469</div>
+          <div style="font-size:12px;color:var(--gray-mid);margin-top:4px">39,900 ÷ 1,403,469</div>
           <span style="display:inline-block;margin-top:8px;padding:2px 9px;border-radius:20px;font-size:12px;font-weight:700;background:#fff3cd;color:#7a5400">Below Personalized Target</span>
         </div>
         <div style="background:var(--red-pale);border-radius:8px;padding:16px;border:1px solid var(--red-light)">
           <div style="font-size:11px;font-weight:800;color:var(--gray-soft);letter-spacing:0.06em;text-transform:uppercase;margin-bottom:6px">From Clicked (Claimed)</div>
           <div style="font-size:32px;font-weight:800;color:var(--red);line-height:1">48.8%</div>
-          <div style="font-size:12px;color:var(--gray-mid);margin-top:4px">39,903 ÷ 81,845</div>
+          <div style="font-size:12px;color:var(--gray-mid);margin-top:4px">39,900 ÷ 81,845</div>
           <span style="display:inline-block;margin-top:8px;padding:2px 9px;border-radius:20px;font-size:12px;font-weight:700;background:#e6f4ea;color:#1e6b36">Exceeds Benchmark</span>
         </div>
       </div>
@@ -559,7 +563,7 @@
     <div class="insight-box">
       <div class="insight-icon ic-good">◆</div>
       <div>
-        <div class="insight-title">Campaign Total: 39,903 Redemptions, ฿3.26M Net Sales ex.vat</div>
+        <div class="insight-title">Campaign Total: 39,900 Redemptions, ฿3.26M Net Sales ex.vat</div>
         <div class="insight-desc">Across 15 campaign days the promotion has generated ฿3,256,618 in net promo sales ex.vat against ฿1,498,758 of discount, at an average ticket of ฿81.6. Cumulative discount rate 46.0% of promo sales.</div>
       </div>
     </div>
@@ -567,14 +571,14 @@
       <div class="insight-icon ic-good">☕</div>
       <div>
         <div class="insight-title">Coffee 60.3% of 5-Week Sales; Cocoa Reaches Its Best Round</div>
-        <div class="insight-desc">Americano Iced leads with 22,797 redemptions (57.1% of all uses, ฿1.18M ex.vat). In Wk5 specifically, Cocoa share jumped to 15.5% from 10.3% — percentage-off pulls demand toward higher-priced drinks, which is exactly the mix shift the campaign needs.</div>
+        <div class="insight-desc">Americano Iced leads with 22,797 redemptions and ฿1.18M ex.vat — roughly 57% of product-level records (see the product-count note below). In Wk5 specifically, Cocoa share jumped to 15.5% from 10.3% — percentage-off pulls demand toward higher-priced drinks, which is exactly the mix shift the campaign needs.</div>
       </div>
     </div>
     <div class="insight-box">
       <div class="insight-icon ic-dark">◷</div>
       <div>
         <div class="insight-title">Peak Hour 08:00 — Mornings Carry 69.9% of All Redemptions</div>
-        <div class="insight-desc">Combined 15-day peak is 08:00 (7,707 uses), with 07:00 at 7,471. The 06:00–10:00 block accounts for 27,890 uses. Wk5 concentrated even harder: 65.0% of its volume landed before 10:00. Barista readiness from 06:00 is non-negotiable on broadcast day.</div>
+        <div class="insight-desc">Combined 15-day peak is 08:00 (7,706 uses), with 07:00 at 7,470. The 06:00–10:00 block accounts for 27,888 uses. Wk5 concentrated even harder: 65.0% of its volume landed before 10:00. Barista readiness from 06:00 is non-negotiable on broadcast day.</div>
       </div>
     </div>
     <div class="insight-box">
@@ -588,7 +592,7 @@
       <div class="insight-icon ic-red">⚠</div>
       <div>
         <div class="insight-title">Multi-Use Vanished in Wk5 — One Coupon per Member</div>
-        <div class="insight-desc">7,851 unique members produced 7,853 redemptions (0.03% multi-use) versus 4.4% in Wk4 and 26.8% in Wk3. Phase 2 issuance appears capped at one coupon per member, which structurally removes within-window repeat visits. Test a 2-coupon allocation next round.</div>
+        <div class="insight-desc">7,848 unique members produced 7,850 redemptions (0.03% multi-use) versus 4.4% in Wk4 and 26.8% in Wk3. Phase 2 issuance appears capped at one coupon per member, which structurally removes within-window repeat visits. Test a 2-coupon allocation next round.</div>
       </div>
     </div>
     <div class="insight-box">
@@ -616,7 +620,7 @@
       <div class="insight-icon ic-warn">⅔</div>
       <div>
         <div class="insight-title">Two-Thirds of Wk5's Volume Shortfall Occurred After the Coupon Was Claimed</div>
-        <div class="insight-desc">Decomposing the −2,495 gap vs Wk4: reach +97, CTR −843 (32.5%), <strong>Click→Redeem −1,748 (67.5%)</strong>. 8,099 Wk5 members claimed a coupon and never used it. A Day-2 reminder to unredeemed claimers is the cheapest recoverable volume in the campaign.</div>
+        <div class="insight-desc">Decomposing the −2,498 gap vs Wk4: reach +97, CTR −843 (32.5%), <strong>Click→Redeem −1,752 (67.5%)</strong>. 8,102 Wk5 members claimed a coupon and never used it. A Day-2 reminder to unredeemed claimers is the cheapest recoverable volume in the campaign.</div>
       </div>
     </div>
     <div class="insight-box">
@@ -676,7 +680,7 @@ new Chart(document.getElementById('phaseChart'), {
   data:{ labels:['Redemptions / day','Net Sales / day (฿)','Discount / day (฿)'],
     datasets:[
       { label:'Phase 1 — 2nd cup ฿20 (Wk1–4)', data:[2671,214139,104217], backgroundColor:'rgba(237,28,36,0.75)', borderRadius:4 },
-      { label:'Phase 2 — 2nd cup −50% (Wk5)',  data:[2618,228984,82717],  backgroundColor:'rgba(0,178,169,0.85)', borderRadius:4 }
+      { label:'Phase 2 — 2nd cup −50% (Wk5)',  data:[2617,228984,82717],  backgroundColor:'rgba(0,178,169,0.85)', borderRadius:4 }
     ] },
   options:{ responsive:true, maintainAspectRatio:false,
     plugins:{ legend:{labels:{font:{size:12}}},
@@ -691,7 +695,7 @@ new Chart(document.getElementById('phaseChart'), {
 new Chart(document.getElementById('hourlyChart'), {
   type:'bar',
   data:{ labels:['06','07','08','09','10','11','12','13','14','15','16','17','18+'],
-    datasets:[{ label:'Redemptions', data:[4160,7471,7707,5204,3348,2821,3476,2106,1362,891,546,319,379],
+    datasets:[{ label:'Redemptions', data:[4160,7470,7706,5204,3348,2820,3476,2106,1362,891,546,319,379],
       backgroundColor:[C.redLt,C.redLt,C.red,C.redLt,C.redLt,C.redLt,C.redLt,C.redLt,C.redLt,C.redLt,C.redLt,C.redLt,C.redLt],
       borderRadius:3 }] },
   options:{ responsive:true, maintainAspectRatio:false,
